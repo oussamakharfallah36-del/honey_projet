@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Database
+honey_results.db
+
+# Dataset / uploads / models كبيرة
+dataset.csv
+dataset/
+data/
+uploads/
+models/rf_fusion.pkl
+
+# System / IDE files
+.DS_Store
+*.log
+*.tmp
